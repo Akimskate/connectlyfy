@@ -1,4 +1,4 @@
-package com.example.connectlyfy
+package com.example.connectlify
 
 import io.flutter.embedding.android.FlutterActivity
 
